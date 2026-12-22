@@ -1,0 +1,12 @@
+Enter student name: Rahul
+Enter subject 1 marks (0-100): 90
+Enter subject 2 marks (0-100): 85
+Enter subject 3 marks (0-100): 80
+Enter subject 4 marks (0-100): 95
+Enter subject 5 marks (0-100): 90
+
+--- STUDENT RESULT ---
+Name: Rahul
+Total Marks: 440.0 / 500
+Percentage: 88.0 %
+Grade: A
